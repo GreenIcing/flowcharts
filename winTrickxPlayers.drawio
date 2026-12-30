@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="OtntDRs6qc4Zi0JqaDYU">
-    <mxGraphModel dx="817" dy="450" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1414" dy="779" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -24,11 +24,14 @@
             <mxPoint x="-1" y="-4" as="offset" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-45" edge="1" parent="1" source="kPCfmxn4PGcpUBkH5j1I-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="_dWe7jfPDxCJddSxiUOw-44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="kPCfmxn4PGcpUBkH5j1I-9" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Are there more cards to compare?" vertex="1">
           <mxGeometry height="100" width="100" x="364" y="300" as="geometry" />
         </mxCell>
         <mxCell id="mjy_vM_suMZyg-BXviwm-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;" value="End" vertex="1">
-          <mxGeometry height="60" width="120" x="344" y="770" as="geometry" />
+          <mxGeometry height="60" width="120" x="151" y="420" as="geometry" />
         </mxCell>
         <mxCell id="_dWe7jfPDxCJddSxiUOw-7" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kPCfmxn4PGcpUBkH5j1I-9" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -41,7 +44,7 @@
         </mxCell>
         <mxCell id="_dWe7jfPDxCJddSxiUOw-17" connectable="0" parent="_dWe7jfPDxCJddSxiUOw-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
           <mxGeometry relative="1" x="-0.792" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint y="-7" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="_dWe7jfPDxCJddSxiUOw-15" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="_dWe7jfPDxCJddSxiUOw-14" value="">
@@ -49,17 +52,121 @@
         </mxCell>
         <mxCell id="_dWe7jfPDxCJddSxiUOw-18" connectable="0" parent="_dWe7jfPDxCJddSxiUOw-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
           <mxGeometry relative="1" x="-0.3391" y="-1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-5" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="_dWe7jfPDxCJddSxiUOw-8" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Is current card a trump?" vertex="1">
           <mxGeometry height="100" width="100" x="364" y="430" as="geometry" />
         </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-19" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_dWe7jfPDxCJddSxiUOw-21" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-20" connectable="0" parent="_dWe7jfPDxCJddSxiUOw-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.6" as="geometry">
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-33" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="_dWe7jfPDxCJddSxiUOw-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-35" connectable="0" parent="_dWe7jfPDxCJddSxiUOw-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.5797" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="_dWe7jfPDxCJddSxiUOw-12" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Is winning card a trump?" vertex="1">
-          <mxGeometry height="100" width="100" x="364" y="560" as="geometry" />
+          <mxGeometry height="100" width="100" x="364" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-23" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kPCfmxn4PGcpUBkH5j1I-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="480" />
+              <mxPoint x="660" y="290" />
+              <mxPoint x="439" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-24" connectable="0" parent="_dWe7jfPDxCJddSxiUOw-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.9677" y="-1" as="geometry">
+            <mxPoint x="2" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-26" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="_dWe7jfPDxCJddSxiUOw-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-27" connectable="0" parent="_dWe7jfPDxCJddSxiUOw-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="0.28" y="1" as="geometry">
+            <mxPoint x="-1" y="-16" as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="_dWe7jfPDxCJddSxiUOw-14" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Is winning card a trump?" vertex="1">
           <mxGeometry height="100" width="100" x="510" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-22" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kPCfmxn4PGcpUBkH5j1I-9">
+          <mxGeometry relative="1" x="-0.1203" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="880" />
+              <mxPoint x="320" y="290" />
+              <mxPoint x="389" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Winning card &amp;lt;-- current card" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-32" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="_dWe7jfPDxCJddSxiUOw-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-34" connectable="0" parent="_dWe7jfPDxCJddSxiUOw-32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.9108" y="-1" as="geometry">
+            <mxPoint x="1" y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-38" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="480.0000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-40" connectable="0" parent="_dWe7jfPDxCJddSxiUOw-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.8318" as="geometry">
+            <mxPoint x="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-25" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Does current card match the leading suit?" vertex="1">
+          <mxGeometry height="110" width="110" x="505" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-36" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="_dWe7jfPDxCJddSxiUOw-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="880" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-37" connectable="0" parent="_dWe7jfPDxCJddSxiUOw-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.9635" as="geometry">
+            <mxPoint y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-39" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-43" connectable="0" parent="_dWe7jfPDxCJddSxiUOw-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.864" y="-1" as="geometry">
+            <mxPoint x="-4" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-31" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Is current card higher ranked?" vertex="1">
+          <mxGeometry height="100" width="100" x="510" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-46" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="mjy_vM_suMZyg-BXviwm-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-44" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Return winning player" vertex="1">
+          <mxGeometry height="60" width="120" x="151" y="320" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
