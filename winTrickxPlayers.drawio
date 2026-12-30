@@ -27,11 +27,16 @@
         <mxCell id="_dWe7jfPDxCJddSxiUOw-45" edge="1" parent="1" source="kPCfmxn4PGcpUBkH5j1I-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="_dWe7jfPDxCJddSxiUOw-44" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="_dWe7jfPDxCJddSxiUOw-47" connectable="0" parent="_dWe7jfPDxCJddSxiUOw-45" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.6786" y="1" as="geometry">
+            <mxPoint x="-1" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="kPCfmxn4PGcpUBkH5j1I-9" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Are there more cards to compare?" vertex="1">
           <mxGeometry height="100" width="100" x="364" y="300" as="geometry" />
         </mxCell>
         <mxCell id="mjy_vM_suMZyg-BXviwm-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;" value="End" vertex="1">
-          <mxGeometry height="60" width="120" x="151" y="420" as="geometry" />
+          <mxGeometry height="60" width="120" x="210" y="420" as="geometry" />
         </mxCell>
         <mxCell id="_dWe7jfPDxCJddSxiUOw-7" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kPCfmxn4PGcpUBkH5j1I-9" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -107,8 +112,8 @@
         <mxCell id="_dWe7jfPDxCJddSxiUOw-22" edge="1" parent="1" source="_dWe7jfPDxCJddSxiUOw-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kPCfmxn4PGcpUBkH5j1I-9">
           <mxGeometry relative="1" x="-0.1203" as="geometry">
             <Array as="points">
-              <mxPoint x="320" y="880" />
-              <mxPoint x="320" y="290" />
+              <mxPoint x="180" y="880" />
+              <mxPoint x="180" y="290" />
               <mxPoint x="389" y="290" />
             </Array>
           </mxGeometry>
@@ -166,7 +171,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="_dWe7jfPDxCJddSxiUOw-44" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Return winning player" vertex="1">
-          <mxGeometry height="60" width="120" x="151" y="320" as="geometry" />
+          <mxGeometry height="60" width="120" x="210" y="320" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
