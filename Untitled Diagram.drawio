@@ -1,9 +1,45 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="OtntDRs6qc4Zi0JqaDYU">
-    <mxGraphModel>
+    <mxGraphModel dx="1178" dy="649" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="kPCfmxn4PGcpUBkH5j1I-6" edge="1" parent="1" source="kPCfmxn4PGcpUBkH5j1I-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kPCfmxn4PGcpUBkH5j1I-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kPCfmxn4PGcpUBkH5j1I-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;" value="Start" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="kPCfmxn4PGcpUBkH5j1I-10" edge="1" parent="1" source="kPCfmxn4PGcpUBkH5j1I-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kPCfmxn4PGcpUBkH5j1I-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kPCfmxn4PGcpUBkH5j1I-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Receive card1, card2, and trumps" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="kPCfmxn4PGcpUBkH5j1I-14" edge="1" parent="1" source="kPCfmxn4PGcpUBkH5j1I-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kPCfmxn4PGcpUBkH5j1I-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kPCfmxn4PGcpUBkH5j1I-18" edge="1" parent="1" source="kPCfmxn4PGcpUBkH5j1I-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kPCfmxn4PGcpUBkH5j1I-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kPCfmxn4PGcpUBkH5j1I-9" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Do both cards have the same suit?" vertex="1">
+          <mxGeometry height="100" width="100" x="364" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="kPCfmxn4PGcpUBkH5j1I-13" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Is card1 a trump?" vertex="1">
+          <mxGeometry height="80" width="80" x="194" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="kPCfmxn4PGcpUBkH5j1I-20" edge="1" parent="1" source="kPCfmxn4PGcpUBkH5j1I-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="kPCfmxn4PGcpUBkH5j1I-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kPCfmxn4PGcpUBkH5j1I-17" parent="1" style="whiteSpace=wrap;html=1;" value="Compare index of cards in deck" vertex="1">
+          <mxGeometry height="60" width="120" x="534" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="kPCfmxn4PGcpUBkH5j1I-19" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Is card1 higher?" vertex="1">
+          <mxGeometry height="100" width="100" x="544" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="kPCfmxn4PGcpUBkH5j1I-22" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="244" y="460" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
