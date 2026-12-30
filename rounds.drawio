@@ -1,26 +1,53 @@
 <mxfile host="app.diagrams.net">
   <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
-    <mxGraphModel dx="934" dy="599" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="982" dy="541" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
-        <mxCell id="w0nlxj0gujuCWN7mCemy-0" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;" value="Start" vertex="1">
-          <mxGeometry height="60" width="120" x="354" y="10" as="geometry" />
+        <mxCell id="w0nlxj0gujuCWN7mCemy-11" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w0nlxj0gujuCWN7mCemy-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="w0nlxj0gujuCWN7mCemy-2" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="w0nlxj0gujuCWN7mCemy-1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Set up game" vertex="1">
-          <mxGeometry height="60" width="120" x="340" y="130" as="geometry" />
+        <mxCell id="w0nlxj0gujuCWN7mCemy-0" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;" value="Start" vertex="1">
+          <mxGeometry height="60" width="120" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="w0nlxj0gujuCWN7mCemy-12" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w0nlxj0gujuCWN7mCemy-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="w0nlxj0gujuCWN7mCemy-3" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="w0nlxj0gujuCWN7mCemy-2" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Generate hands" vertex="1">
-          <mxGeometry height="60" width="120" x="60" y="120" as="geometry" />
+          <mxGeometry height="60" width="120" x="10" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="w0nlxj0gujuCWN7mCemy-13" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w0nlxj0gujuCWN7mCemy-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="w0nlxj0gujuCWN7mCemy-4" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="w0nlxj0gujuCWN7mCemy-3" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Choose trumps" vertex="1">
-          <mxGeometry height="60" width="120" x="61" y="250" as="geometry" />
+          <mxGeometry height="60" width="120" x="10" y="270" as="geometry" />
         </mxCell>
         <mxCell id="w0nlxj0gujuCWN7mCemy-4" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Sort cards in hands by value" vertex="1">
-          <mxGeometry height="60" width="120" x="61" y="390" as="geometry" />
+          <mxGeometry height="60" width="120" x="10" y="360" as="geometry" />
         </mxCell>
         <mxCell id="w0nlxj0gujuCWN7mCemy-5" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Choose card to play" vertex="1">
-          <mxGeometry height="60" width="120" x="360" y="290" as="geometry" />
+          <mxGeometry height="60" width="120" x="340" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="w0nlxj0gujuCWN7mCemy-6" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Play cards" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="w0nlxj0gujuCWN7mCemy-7" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Determine winner" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="w0nlxj0gujuCWN7mCemy-8" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Tricks remaining in round?" vertex="1">
+          <mxGeometry height="100" width="100" x="350" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="w0nlxj0gujuCWN7mCemy-9" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="100" width="100" x="380" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="w0nlxj0gujuCWN7mCemy-15" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w0nlxj0gujuCWN7mCemy-0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="w0nlxj0gujuCWN7mCemy-10" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="70" as="sourcePoint" />
+            <mxPoint x="70" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w0nlxj0gujuCWN7mCemy-10" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Choose number of players" vertex="1">
+          <mxGeometry height="60" width="120" x="10" y="100" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
